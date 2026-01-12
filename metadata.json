@@ -1,0 +1,9 @@
+{
+  "name": "Roaring 40s",
+  "description": "An interactive health and wellness guide for the over-40 club, featuring body-part specific 'reels' and advice for the aging gracefully (or grumpily) generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

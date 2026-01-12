@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.roaring40s.app",
+  "appName": "Roaring 40s",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
